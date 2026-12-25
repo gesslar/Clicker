@@ -7,16 +7,15 @@
     "ignoredFiles": "Disable",
     "globals": [
       "gmod",
-      "mudlet"
+      "mudlet",
+      "helper"
     ],
     "disable": [
-      "lowercase-global",
-      "duplicate-set-field"
+      "lowercase-global"
     ]
   },
   "workspace": {
     "library": [
-      "library",
       "$HOME/.config/Code/User/globalStorage/delwing.mudlet-scripts-sdk/docs",
       "$HOME/.config/VSCodium/User/globalStorage/delwing.mudlet-scripts-sdk/docs",
       "node_modules/@gesslar/glu/build/library"
@@ -25,8 +24,7 @@
       "Glu-single.lua",
       "src/resources/vendor",
       "src/resources/test",
-      "delwing.mudlet-scripts-sdk",
-      "tests"
+      "delwing.mudlet-scripts-sdk"
     ],
     "useGitIgnore": true
   }
