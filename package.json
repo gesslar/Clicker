@@ -1,9 +1,15 @@
 {
   "name": "clicker",
   "version": "2.0.4",
+  "description": "Make URLs clickable",
   "author": {
     "name": "gesslar"
   },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gesslar/Clicker.git"
+  },
+  "homepage": "https://github.com/gesslar/Clicker",
   "scripts": {
     "build": "npx -y @gesslar/muddy",
     "watch": "npx -y @gesslar/muddy -w",
